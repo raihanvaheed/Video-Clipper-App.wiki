@@ -1,5 +1,3 @@
-# Bugs and Resolutions
-
 This page documents the bugs encountered during the development of the Video Clipper application and how they were resolved.
 
 ## Bug: Cannot find module 'cors' or its corresponding type declarations
