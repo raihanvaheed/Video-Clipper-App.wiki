@@ -4,67 +4,29 @@ This page documents the steps taken to set up the Video Clipper application.
 
 ## Initial Setup Steps
 
-### 1. Setting Up the Project Environment
-- Installed Node.js and npm.
-- Used `create-react-app` with a TypeScript template to create the project.
+The initial setup of the Video Clipper application began with installing Node.js and npm. Using `create-react-app` with a TypeScript template, the foundational project structure was created. This provided a well-organized starting point for the development of the application.
 
-### 2. Creating a GitHub Repository
-- Created a new repository on GitHub named `video-clipper-app`.
-- Added a `.gitignore` template for Node.js projects.
-- Selected the MIT License for the project.
+Next, a new repository named `video-clipper-app` was created on GitHub. To ensure the repository remained clean and free of unnecessary files, a `.gitignore` template for Node.js projects was added. The MIT License was selected for the project, making it open-source and available for others to use and contribute to.
 
-### 3. Connecting Local Project to GitHub
-- Initialized a local git repository.
-- Linked the local repository to the GitHub repository.
-- Staged, committed, and pushed the initial project setup to GitHub.
+The local project was then connected to the GitHub repository. This involved initializing a local git repository, linking it to the GitHub repository by adding the remote origin URL, and finally, staging, committing, and pushing the initial project setup to GitHub.
 
 ## Developing the Video Clipper Application
 
-### Step 1: Setting Up the Project Structure
-- Created directories and files for organizing the project.
+The development of the Video Clipper application began with setting up the project structure. This included creating the necessary directories and files to organize the project effectively.
 
-### Step 2: Adding Basic Content to `index.html`
-- Ensured `index.html` in the `public` directory has a root div.
+Basic content was added to the `index.html` file located in the `public` directory. It was ensured that the file contained a root div for the React application to render into. Following this, essential dependencies such as React and TypeScript types were installed to support the development process.
 
-### Step 3: Installing Necessary Dependencies
-- Installed React, TypeScript types, and additional dependencies.
+A basic video player component was created in `src/components/VideoPlayer.tsx`. This component laid the groundwork for the primary functionality of the application—playing video files. The `src/App.tsx` file was then updated to include the `VideoPlayer` component, and basic styling was added in `src/styles/App.css` to enhance the appearance of the application.
 
-### Step 4: Creating the VideoPlayer Component
-- Created a basic video player component in `src/components/VideoPlayer.tsx`.
-
-### Step 5: Setting Up the App Component
-- Updated `src/App.tsx` to include the `VideoPlayer` component.
-- Added basic styling in `src/styles/App.css`.
-
-### Step 6: Updating the Entry Point
-- Ensured `index.tsx` correctly renders the `App` component.
-
-### Step 7: Running and Testing the Application
-- Started the development server and verified the application.
-
-### Step 8: Committing and Pushing Changes to GitHub
-- Staged, committed, and pushed the changes to GitHub.
+To ensure the application rendered correctly, the `index.tsx` file was updated to correctly render the `App` component. With these changes in place, the development server was started, and the application was verified to be working as expected. Once everything was confirmed to be functioning correctly, the changes were staged, committed, and pushed to GitHub.
 
 ## Frontend-Backend Separation
 
-### Step 1: Creating a New Directory Structure
-- Created `client` for the front end and `server` for the back end.
+As the project evolved, it became clear that separating the frontend and backend code would be beneficial for scalability and maintainability. A new directory structure was created, with `client` designated for the frontend code and `server` for the backend code.
 
-### Step 2: Moving Front-End Code to `client`
-- Moved all existing React code to the `client` directory.
+All existing React code was moved to the `client` directory. For the backend setup, a new Node.js project was initialized in the `server` directory. TypeScript was configured for the backend to maintain consistency across the project. The backend directory structure was set up, and a basic Express server was created to handle API requests.
 
-### Step 3: Setting Up the Back End
-- Initialized a new Node.js project for the back end.
-- Configured TypeScript for the back end.
-- Set up the back-end directory structure.
-- Created a basic Express server.
+A sample video clip, "WelcomeToJurassicPark.mp4", was added to the `client/public` directory to demonstrate the video player's functionality. The `VideoPlayer` component was updated to reference this video file, allowing it to be played within the application.
 
-### Step 4: Adding Sample Clip
-- Saved "WelcomeToJurassicPark.mp4" in `client/public`.
-- Updated `VideoPlayer` component to reference the video file.
+The `README.md` file was updated to include information about the project setup, development steps, and future plans. After making these updates, all changes were staged, committed, and pushed to GitHub, ensuring that the repository was up-to-date with the latest improvements.
 
-### Step 5: Updating the README
-- Added information about the project, setup, and next steps to the `README.md`.
-
-### Step 6: Committing and Pushing All Changes
-- Staged, committed, and pushed all changes to GitHub.
