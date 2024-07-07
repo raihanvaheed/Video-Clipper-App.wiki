@@ -2,7 +2,7 @@
 
 This page documents the steps taken to set up the Video Clipper application.
 
-## Initial Setup Steps
+## Setup (Branch: Master)
 
 The initial setup of the Video Clipper application began with installing Node.js and npm. Using `create-react-app` with a TypeScript template, the foundational project structure was created. This provided a well-organized starting point for the development of the application.
 
@@ -29,4 +29,42 @@ All existing React code was moved to the `client` directory. For the backend set
 A sample video clip, "WelcomeToJurassicPark.mp4", was added to the `client/public` directory to demonstrate the video player's functionality. The `VideoPlayer` component was updated to reference this video file, allowing it to be played within the application.
 
 The `README.md` file was updated to include information about the project setup, development steps, and future plans. After making these updates, all changes were staged, committed, and pushed to GitHub, ensuring that the repository was up-to-date with the latest improvements.
+
+## Improve UI (Branch: improve-ui)
+
+### Changes Overview
+
+In the `improve-ui` branch, several changes were made to enhance the user interface and add new functionalities. Below are the changes made:
+
+1. **Added an Upload Video Feature**:
+   - A button was added to allow users to upload a video from their local computer.
+   - When a video is selected, it is displayed in the video player.
+
+2. **Updated UI Layout**:
+   - The layout was updated to make the video player larger and cleaner.
+   - Text was added to guide users to try playing a video.
+
+3. **Styling Enhancements**:
+   - CSS styles were updated to improve the visual appeal of the application.
+   - A gradient blue button was added for the "Add Video" feature.
+
+### Files Changed
+
+1. **App Component (`src/App.tsx`)**:
+   - Updated to include the upload video button and handle video file selection.
+   - Modified to update the text to guide users.
+
+2. **Video Player Component (`src/components/VideoPlayer.tsx`)**:
+   - Updated to accept and display the video source from the uploaded file.
+
+3. **Styles (`src/styles/App.css`)**:
+   - Enhanced styles for the layout, video player, and buttons.
+
+4. **TypeScript Configuration (`client/tsconfig.json`)**:
+   - Updated to ensure proper inclusion and exclusion of paths for TypeScript compilation.
+
+5. **Dependencies (`client/package.json`)**:
+   - Added necessary dependencies for UI enhancements and functionality.
+
+
 
