@@ -66,7 +66,8 @@ In the `improve-ui` branch, several changes were made to enhance the user interf
 5. **Dependencies (`client/package.json`)**:
    - Added necessary dependencies for UI enhancements and functionality.
 
-### Integrate YOLO with Python Backend (Branch: yolo)
+
+## Integrate YOLO with Python Backend (Branch: yolo)
 
 ### Changes Overview
 
@@ -108,19 +109,6 @@ In the `yolo` branch, several changes were made to integrate YOLO with OpenCV fo
 6. **Updated .gitignore**:
    - Added entries to exclude virtual environment directories, compiled Python files, uploads, and processed video directories from version control.
 
-### Populate `models` Directory
+### Note on YOLO Model Weights
 
-Before running the backend server, ensure that the `models` directory is populated with the necessary YOLO configuration files, weights, and COCO labels. You can download these files from the following links:
-
-- **YOLOv3 Configuration File (`yolov3.cfg`)**:
-  - Download from: [YOLOv3 Config](https://github.com/pjreddie/darknet/blob/master/cfg/yolov3.cfg)
-
-- **YOLOv3 Weights (`yolov3.weights`)**:
-  - Download from: [YOLOv3 Weights](https://pjreddie.com/media/files/yolov3.weights)
-
-- **COCO Labels (`coco.names`)**:
-  - Download from: [COCO Labels](https://github.com/pjreddie/darknet/blob/master/data/coco.names)
-
-Place these files in the `python-backend/models` directory.
-
-
+Due to the large size of the YOLO model weights, these files are not included in the repository. You need to download the YOLO configuration file, weights, and COCO labels yourself and place them in the `python-backend/models` directory. Refer to the README for download links and instructions.
