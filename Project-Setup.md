@@ -1,5 +1,3 @@
-# Project Setup
-
 This page documents the steps taken to set up the Video Clipper application.
 
 ## Setup (Branch: Master)
@@ -95,3 +93,61 @@ On the frontend, the UI was enhanced to show the original video uploaded by the 
 ### Note on YOLO Model Weights
 
 Due to the large size of the YOLO model weights, these files are not included in the repository. Users need to download the YOLO configuration file, weights, and COCO labels themselves and place them in the `python-backend/models` directory. Refer to the README for download links and detailed instructions. This ensures that the repository remains manageable and avoids issues with large file sizes.
+
+## Project Structure
+
+This section outlines the directory structure of the Video Clipper application. The project is organized into separate frontend and backend directories to enhance scalability and maintainability. The frontend code resides in the `client` directory, while the backend code is housed in the `python-backend` and `server` directories. Each directory contains relevant subdirectories and files necessary for the development and functionality of the application.
+
+```
+video-clipper-app/
+├── client/
+│   ├── public/
+│   │   ├── WelcomeToJurassicPark.mp4
+│   │   ├── index.html
+│   │   └── ...
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   │   └── VideoPlayer.tsx
+│   │   ├── pages/
+│   │   ├── styles/
+│   │   │   ├── App.css
+│   │   │   └── index.css
+│   │   ├── App.tsx
+│   │   ├── index.tsx
+│   │   ├── react-app-env.d.ts
+│   │   └── ...
+│   ├── .gitignore
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── ...
+├── python-backend/
+│   ├── models/
+│   │   └── yolov3.weights
+│   ├── processed/
+│   │   └── (processed videos)
+│   ├── src/
+│   │   ├── app.py
+│   │   ├── utils.py
+│   │   └── yolo.py
+│   ├── uploads/
+│   ├── venv/
+│   ├── .gitignore
+│   ├── requirements.txt
+│   └── ...
+├── server/
+│   ├── src/
+│   │   ├── routes/
+│   │   │   └── index.ts
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   └── app.ts
+│   ├── .gitignore
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── ...
+├── .gitignore
+├── README.md
+└── ...
+```
