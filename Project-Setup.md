@@ -66,5 +66,61 @@ In the `improve-ui` branch, several changes were made to enhance the user interf
 5. **Dependencies (`client/package.json`)**:
    - Added necessary dependencies for UI enhancements and functionality.
 
+### Integrate YOLO with Python Backend (Branch: yolo)
+
+### Changes Overview
+
+In the `yolo` branch, several changes were made to integrate YOLO with OpenCV for video processing and enhance the backend with Python and Flask. Below are the changes made:
+
+1. **Integrated YOLO with OpenCV**:
+   - Added YOLO model integration to process videos and detect objects.
+   - Created Python backend using Flask to handle video uploads and processing.
+
+2. **Created Flask Application**:
+   - Developed endpoints for uploading videos, tracking processing progress, and serving processed videos.
+
+3. **Implemented Video Processing Logic**:
+   - Added utility functions for processing uploaded videos using YOLO and OpenCV, and saving the processed videos in a designated folder.
+
+4. **Enhanced UI for Video Processing**:
+   - Updated the UI to show the original video and display a message indicating where the processed video is saved.
+   - Added a progress bar to display the processing status of the uploaded video.
+
+### Files Changed
+
+1. **App Component (`src/App.tsx`)**:
+   - Updated to handle video upload and integrate with the Flask backend.
+   - Added a progress indicator for video processing.
+   - Updated UI to show the original video and indicate the location of the processed video.
+
+2. **Video Player Component (`src/components/VideoPlayer.tsx`)**:
+   - Displayed the original video and added a message about the processed video location.
+
+3. **Flask Application (`python-backend/src/app.py`)**:
+   - Created Flask application with endpoints for video upload, progress tracking, and serving processed videos.
+
+4. **YOLO Integration (`python-backend/src/yolo.py`)**:
+   - Implemented YOLO model loading and object detection functions.
+
+5. **Utility Functions (`python-backend/src/utils.py`)**:
+   - Added utility functions for video processing using YOLO and OpenCV.
+
+6. **Updated .gitignore**:
+   - Added entries to exclude virtual environment directories, compiled Python files, uploads, and processed video directories from version control.
+
+### Populate `models` Directory
+
+Before running the backend server, ensure that the `models` directory is populated with the necessary YOLO configuration files, weights, and COCO labels. You can download these files from the following links:
+
+- **YOLOv3 Configuration File (`yolov3.cfg`)**:
+  - Download from: [YOLOv3 Config](https://github.com/pjreddie/darknet/blob/master/cfg/yolov3.cfg)
+
+- **YOLOv3 Weights (`yolov3.weights`)**:
+  - Download from: [YOLOv3 Weights](https://pjreddie.com/media/files/yolov3.weights)
+
+- **COCO Labels (`coco.names`)**:
+  - Download from: [COCO Labels](https://github.com/pjreddie/darknet/blob/master/data/coco.names)
+
+Place these files in the `python-backend/models` directory.
 
 
