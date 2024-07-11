@@ -58,6 +58,8 @@ Styling enhancements were made to further refine the visual appeal of the applic
    - Necessary dependencies for UI enhancements and functionality were added to the `client/package.json` file. This ensures that all required packages are included, allowing the new features and styling enhancements to work correctly.
 
 
+
+
 ## Integrate YOLO with Python Backend (Branch: yolo)
 
 The integration of YOLO with the Python backend marks a significant milestone in the development of the Video Clipper application. This stage involved enhancing the backend to handle video processing using YOLO and OpenCV, as well as updating the UI to reflect these changes.
@@ -73,10 +75,10 @@ On the frontend, the UI was enhanced to show the original video uploaded by the 
 ### Files Changed
 
 1. **App Component (`src/App.tsx`)**:
-   - The `App.tsx` file was updated to handle video uploads and integrate with the Flask backend. A progress indicator was added to show the status of video processing, and the UI was updated to display the original video and indicate the location of the processed video.
+   - The `App.tsx` file was updated to handle video uploads and integrate with the Flask backend. A progress indicator was added to show the status of video processing, and the UI was updated to display the original video and the processed video once processing is complete.
 
 2. **Video Player Component (`src/components/VideoPlayer.tsx`)**:
-   - The `VideoPlayer.tsx` component was modified to display the original video uploaded by the user. Additionally, a message was added to inform users about the location of the processed video.
+   - The `VideoPlayer.tsx` component was modified to display both the original video uploaded by the user and the processed video once processing is complete.
 
 3. **Flask Application (`python-backend/src/app.py`)**:
    - A new Flask application was created in `app.py`. This application includes endpoints for uploading videos, tracking the progress of video processing, and serving the processed videos.
@@ -85,7 +87,7 @@ On the frontend, the UI was enhanced to show the original video uploaded by the 
    - The `yolo.py` file was developed to implement YOLO model loading and object detection functions, enabling the backend to process videos using YOLO and OpenCV.
 
 5. **Utility Functions (`python-backend/src/utils.py`)**:
-   - Utility functions were added in `utils.py` to handle the video processing logic, including the integration with YOLO and OpenCV to detect objects in the videos.
+   - Utility functions were added in `utils.py` to handle the video processing logic, including the integration with YOLO and OpenCV to detect objects in the videos. The video encoding was updated to use the H264 codec to ensure compatibility with browsers.
 
 6. **Updated .gitignore**:
    - The `.gitignore` file was updated to exclude virtual environment directories, compiled Python files, uploads, and processed video directories from version control, ensuring the repository remains clean and free of unnecessary files.
@@ -93,7 +95,6 @@ On the frontend, the UI was enhanced to show the original video uploaded by the 
 ### Note on YOLO Model Weights
 
 Due to the large size of the YOLO model weights, these files are not included in the repository. Users need to download the YOLO configuration file, weights, and COCO labels themselves and place them in the `python-backend/models` directory. Refer to the README for download links and detailed instructions. This ensures that the repository remains manageable and avoids issues with large file sizes.
-
 ## Project Structure
 
 This section outlines the directory structure of the Video Clipper application. The project is organized into separate frontend and backend directories to enhance scalability and maintainability. The frontend code resides in the `client` directory, while the backend code is housed in the `python-backend` and `server` directories. Each directory contains relevant subdirectories and files necessary for the development and functionality of the application.
