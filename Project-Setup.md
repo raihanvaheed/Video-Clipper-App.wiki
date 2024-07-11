@@ -32,39 +32,32 @@ The `README.md` file was updated to include information about the project setup,
 
 ## Improve UI (Branch: improve-ui)
 
+The `improve-ui` branch focused on improving the user experience by adding an upload video feature, updating the layout for better usability, and enhancing the overall visual appeal of the application. This stage involved several key changes, including the addition of an upload video feature, updates to the UI layout, and styling enhancements to improve the overall visual appeal of the application. These changes were committed and merged into the `master` branch, resulting in a more functional and visually appealing Video Clipper application.
+
 ### Changes Overview
 
-In the `improve-ui` branch, several changes were made to enhance the user interface and add new functionalities. Below are the changes made:
+To begin with, an upload video feature was added to the application. This involved introducing a button that allows users to upload a video from their local computer. Once a video is selected, it is displayed in the video player, providing users with an interactive way to view their videos directly within the application.
 
-1. **Added an Upload Video Feature**:
-   - A button was added to allow users to upload a video from their local computer.
-   - When a video is selected, it is displayed in the video player.
+The UI layout was also updated to make the video player larger and cleaner. This change aimed to improve the user experience by providing a more visually appealing and user-friendly interface. Additionally, text was added to guide users, prompting them to try playing a video, which helps in making the application more intuitive.
 
-2. **Updated UI Layout**:
-   - The layout was updated to make the video player larger and cleaner.
-   - Text was added to guide users to try playing a video.
-
-3. **Styling Enhancements**:
-   - CSS styles were updated to improve the visual appeal of the application.
-   - A gradient blue button was added for the "Add Video" feature.
+Styling enhancements were made to further refine the visual appeal of the application. CSS styles were updated to improve the layout, video player, and buttons. A gradient blue button was specifically designed for the "Add Video" feature, adding a modern and attractive touch to the UI.
 
 ### Files Changed
 
 1. **App Component (`src/App.tsx`)**:
-   - Updated to include the upload video button and handle video file selection.
-   - Modified to update the text to guide users.
+   - The `App.tsx` file was updated to include the upload video button and handle video file selection. The text in the application was also modified to guide users, encouraging them to try playing a video.
 
 2. **Video Player Component (`src/components/VideoPlayer.tsx`)**:
-   - Updated to accept and display the video source from the uploaded file.
+   - The `VideoPlayer.tsx` component was updated to accept and display the video source from the uploaded file. This change allows the video player to dynamically display the video selected by the user.
 
 3. **Styles (`src/styles/App.css`)**:
-   - Enhanced styles for the layout, video player, and buttons.
+   - The CSS styles in `App.css` were enhanced to improve the layout, video player, and buttons. These changes aimed to provide a more polished and visually appealing interface.
 
 4. **TypeScript Configuration (`client/tsconfig.json`)**:
-   - Updated to ensure proper inclusion and exclusion of paths for TypeScript compilation.
+   - The `tsconfig.json` file in the `client` directory was updated to ensure proper inclusion and exclusion of paths for TypeScript compilation. This helps in maintaining the integrity and consistency of the TypeScript configuration.
 
 5. **Dependencies (`client/package.json`)**:
-   - Added necessary dependencies for UI enhancements and functionality.
+   - Necessary dependencies for UI enhancements and functionality were added to the `client/package.json` file. This ensures that all required packages are included, allowing the new features and styling enhancements to work correctly.
 
 
 ## Integrate YOLO with Python Backend (Branch: yolo)
