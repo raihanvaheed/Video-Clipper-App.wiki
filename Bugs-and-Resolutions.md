@@ -87,13 +87,6 @@ No inputs were found in config file 'c:/Users/rvahe/Documents/Coursework/ClipTra
 **Resolution:**
 - Updated `client/tsconfig.json` to ensure proper inclusion and exclusion paths.
 - Committed and pushed the changes.
-```
-
-### Explanation of Changes
-
-- **Detailed each bug and issue** encountered during the development process.
-- **Explained resolutions** clearly without including actual code, just descriptions of the actions taken.
-- **Mentioned the files** that were affected or updated to resolve each issue.
 
 ## Bug: YOLO Weights Too Large to Push to GitHub
 
@@ -187,3 +180,4 @@ GET /processed/BatemanWalking.mp4 HTTP/1.1 404 -
 - **Detailed each bug and issue** encountered during the development process.
 - **Explained resolutions** clearly without including actual code, just descriptions of the actions taken.
 - **Mentioned the files** that were affected or updated to resolve each issue.
+```
