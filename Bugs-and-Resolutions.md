@@ -111,8 +111,10 @@ GET /processed/PatrickWalking.mp4 HTTP/1.1 404 -
 **Resolution:**
 - Verified the processed video file path and ensured it was correctly written.
 - Checked file permissions and confirmed the file could be accessed locally.
-- Decided to inform users that the processed video is saved in the "processed" folder as a temporary workaround.
-- Created a GitHub issue to address this problem in the next development stage.
+- Updated the `process_video` function to use the H264 codec for better browser compatibility.
+- Updated the frontend (`App.tsx` and `VideoPlayer.tsx`) to display both the original and processed videos correctly.
+- Verified that the processed video is correctly displayed in the UI and plays without issues.
+- Closed the GitHub issue with the merge of the pull request that implemented these fixes.
 
 ## Bug: ReactDOM.render Deprecated in React 18
 
