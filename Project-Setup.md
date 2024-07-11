@@ -10,7 +10,7 @@ Next, a new repository named `video-clipper-app` was created on GitHub. To ensur
 
 The local project was then connected to the GitHub repository. This involved initializing a local git repository, linking it to the GitHub repository by adding the remote origin URL, and finally, staging, committing, and pushing the initial project setup to GitHub.
 
-## Developing the Video Clipper Application
+## Developing the Video Clipper Application (Branch: Master)
 
 The development of the Video Clipper application began with setting up the project structure. This included creating the necessary directories and files to organize the project effectively.
 
@@ -20,7 +20,7 @@ A basic video player component was created in `src/components/VideoPlayer.tsx`. 
 
 To ensure the application rendered correctly, the `index.tsx` file was updated to correctly render the `App` component. With these changes in place, the development server was started, and the application was verified to be working as expected. Once everything was confirmed to be functioning correctly, the changes were staged, committed, and pushed to GitHub.
 
-## Frontend-Backend Separation
+## Frontend-Backend Separation (Branch: Master)
 
 As the project evolved, it became clear that separating the frontend and backend code would be beneficial for scalability and maintainability. A new directory structure was created, with `client` designated for the frontend code and `server` for the backend code.
 
