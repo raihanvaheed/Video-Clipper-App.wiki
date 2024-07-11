@@ -175,9 +175,4 @@ GET /processed/BatemanWalking.mp4 HTTP/1.1 404 -
 - Verified that static files could be served correctly after the fix.
 - Committed and pushed the changes.
 
-### Explanation of Changes
-
-- **Detailed each bug and issue** encountered during the development process.
-- **Explained resolutions** clearly without including actual code, just descriptions of the actions taken.
-- **Mentioned the files** that were affected or updated to resolve each issue.
 ```
