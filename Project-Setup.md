@@ -69,46 +69,36 @@ In the `improve-ui` branch, several changes were made to enhance the user interf
 
 ## Integrate YOLO with Python Backend (Branch: yolo)
 
-### Changes Overview
+The integration of YOLO with the Python backend marks a significant milestone in the development of the Video Clipper application. This stage involved enhancing the backend to handle video processing using YOLO and OpenCV, as well as updating the UI to reflect these changes.
 
-In the `yolo` branch, several changes were made to integrate YOLO with OpenCV for video processing and enhance the backend with Python and Flask. Below are the changes made:
+To start, YOLO was integrated with OpenCV to enable video processing and object detection. A Python backend was created using Flask to manage video uploads, process the videos using YOLO, and handle the progress tracking of the video processing.
 
-1. **Integrated YOLO with OpenCV**:
-   - Added YOLO model integration to process videos and detect objects.
-   - Created Python backend using Flask to handle video uploads and processing.
+The Flask application was developed to include endpoints for uploading videos, tracking the progress of video processing, and serving the processed videos. This provided a robust backend solution to manage and process videos uploaded by users.
 
-2. **Created Flask Application**:
-   - Developed endpoints for uploading videos, tracking processing progress, and serving processed videos.
+To facilitate the video processing, utility functions were implemented to handle the video processing logic using YOLO and OpenCV. These functions were responsible for taking the uploaded video, processing it to detect objects, and saving the processed video in a designated folder.
 
-3. **Implemented Video Processing Logic**:
-   - Added utility functions for processing uploaded videos using YOLO and OpenCV, and saving the processed videos in a designated folder.
-
-4. **Enhanced UI for Video Processing**:
-   - Updated the UI to show the original video and display a message indicating where the processed video is saved.
-   - Added a progress bar to display the processing status of the uploaded video.
+On the frontend, the UI was enhanced to show the original video uploaded by the user and display a message indicating where the processed video is saved. A progress bar was also added to display the processing status of the uploaded video, providing users with real-time feedback on the processing progress.
 
 ### Files Changed
 
 1. **App Component (`src/App.tsx`)**:
-   - Updated to handle video upload and integrate with the Flask backend.
-   - Added a progress indicator for video processing.
-   - Updated UI to show the original video and indicate the location of the processed video.
+   - The `App.tsx` file was updated to handle video uploads and integrate with the Flask backend. A progress indicator was added to show the status of video processing, and the UI was updated to display the original video and indicate the location of the processed video.
 
 2. **Video Player Component (`src/components/VideoPlayer.tsx`)**:
-   - Displayed the original video and added a message about the processed video location.
+   - The `VideoPlayer.tsx` component was modified to display the original video uploaded by the user. Additionally, a message was added to inform users about the location of the processed video.
 
 3. **Flask Application (`python-backend/src/app.py`)**:
-   - Created Flask application with endpoints for video upload, progress tracking, and serving processed videos.
+   - A new Flask application was created in `app.py`. This application includes endpoints for uploading videos, tracking the progress of video processing, and serving the processed videos.
 
 4. **YOLO Integration (`python-backend/src/yolo.py`)**:
-   - Implemented YOLO model loading and object detection functions.
+   - The `yolo.py` file was developed to implement YOLO model loading and object detection functions, enabling the backend to process videos using YOLO and OpenCV.
 
 5. **Utility Functions (`python-backend/src/utils.py`)**:
-   - Added utility functions for video processing using YOLO and OpenCV.
+   - Utility functions were added in `utils.py` to handle the video processing logic, including the integration with YOLO and OpenCV to detect objects in the videos.
 
 6. **Updated .gitignore**:
-   - Added entries to exclude virtual environment directories, compiled Python files, uploads, and processed video directories from version control.
+   - The `.gitignore` file was updated to exclude virtual environment directories, compiled Python files, uploads, and processed video directories from version control, ensuring the repository remains clean and free of unnecessary files.
 
 ### Note on YOLO Model Weights
 
-Due to the large size of the YOLO model weights, these files are not included in the repository. You need to download the YOLO configuration file, weights, and COCO labels yourself and place them in the `python-backend/models` directory. Refer to the README for download links and instructions.
+Due to the large size of the YOLO model weights, these files are not included in the repository. Users need to download the YOLO configuration file, weights, and COCO labels themselves and place them in the `python-backend/models` directory. Refer to the README for download links and detailed instructions. This ensures that the repository remains manageable and avoids issues with large file sizes.
