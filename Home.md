@@ -4,5 +4,5 @@ Welcome to the Video Clipper Project Wiki! This project is a web-based tool desi
 
 ## Table of Contents
 
-- [Project Setup](./Project-Setup)
+- [Project Setup](./Project-Journal)
 - [Bugs and Resolutions](./Bugs-and-Resolutions)
